@@ -49,3 +49,7 @@ SRM Institute of Science and Technology
   <img src="https://img.shields.io/badge/LTspice-CC0000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
+### 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Brihathi&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=Brihathi\&show_icons=true\&theme=tokyonight)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Brihathi&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Brihathi\&layout=compact\&theme=tokyonight)" height="165" /> \</p>
+
