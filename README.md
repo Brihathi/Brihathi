@@ -20,13 +20,15 @@ I'm passionate about electronics, digital systems, semiconductor technology and 
 - **Tools:** ModelSim, Logisim, LTspice
 - **Currently Learning:** CMOS Design, Vivado, Synopsys Design Compiler
 
+
 ### 🚀 Featured Project
+### 💧 AQUA-TDS – Adaptive TDS Controller
+- Designed a Verilog-based adaptive TDS mixing controller for an RO water purifier.
+- Implemented FSM-based control and adaptive valve-step logic.
+- Verified functionality using a Verilog testbench.
+- **Tools:** Verilog, Icarus Verilog, GTKWave.
 
-**AQUA-TDS – Verilog-Based RO Water Quality Controller**
-
-- Simulation-based water quality control system.
-- Adaptive TDS adjustment using Verilog HDL.
-- RTL synthesis and physical design exploration using Yosys and OpenROAD.
+🔗 [View Project](https://github.com/Brihathi/AQUA-TDS-Verilog)
 
 ### 🎓 Education
 B.Tech – Electronics and Communication Engineering  
